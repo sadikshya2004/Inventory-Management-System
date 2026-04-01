@@ -1,0 +1,4 @@
+Loafer Light, GoldStar,294,1000.0, domestic
+Inigo 732, Caliber,106,2800.0, domestic
+Lite Racer, Adidas,87,7000.0, international
+Causal Wear,Ethnic,50,1200.0,domestic
